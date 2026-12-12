@@ -1,8 +1,14 @@
+// Add your OpenWeatherMap API key here: https://openweathermap.org/api
 const apiKey = "YOUR_API_KEY";
 
 async function getWeather() {
 
     const cityInput = document.getElementById("cityInput").value;
+
+    if (apiKey === "YOUR_API_KEY") {
+        alert("Add your OpenWeatherMap API key in script.js first.");
+        return;
+    }
 
     if(cityInput === ""){
         alert("Please enter a city.");
@@ -10,7 +16,7 @@ async function getWeather() {
     }
 
     const url =
-    `https://api.openweathermap.org/data/2.5/weather?q=${cityInput}&appid=${apiKey}&units=metric`;
+    `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(cityInput)}&appid=${apiKey}&units=metric`;
 
     try{
 
