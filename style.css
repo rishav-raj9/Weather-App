@@ -65,6 +65,13 @@ body{
     margin-top:25px;
 }
 
+.app-message{
+    margin-top:12px;
+    color:#bae6fd;
+    font-size:.9rem;
+    line-height:1.4;
+}
+
 .weather-info img{
     width:100px;
     margin:10px auto;
