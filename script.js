@@ -1,19 +1,8 @@
-// Add your OpenWeatherMap API key here: https://openweathermap.org/api
-const apiKey = "89c784610c1a3107bda12acb7ff754fa";
 const appMessage = document.getElementById("appMessage");
-
-if (apiKey === "YOUR_API_KEY") {
-    appMessage.textContent = "Add an OpenWeatherMap API key in script.js to enable live weather.";
-}
 
 async function getWeather() {
 
     const cityInput = document.getElementById("cityInput").value;
-
-    if (apiKey === "YOUR_API_KEY") {
-        appMessage.textContent = "Live weather is unavailable until an OpenWeatherMap API key is added in script.js.";
-        return;
-    }
 
     if(cityInput === ""){
         appMessage.textContent = "Please enter a city.";
@@ -22,8 +11,7 @@ async function getWeather() {
 
     appMessage.textContent = "Loading weather…";
 
-    const url =
-    `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(cityInput)}&appid=${apiKey}&units=metric`;
+    const url = `/api/weather?city=${encodeURIComponent(cityInput)}`;
 
     try{
 
