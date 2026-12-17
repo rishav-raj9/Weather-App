@@ -1,76 +1,120 @@
-🌦️ Weather App
+# Weather App
 
-A modern, responsive, and user-friendly weather application built using HTML, CSS, and JavaScript, powered by the OpenWeatherMap API. This project provides real-time weather information for any city worldwide through a clean and intuitive interface. Designed with simplicity and performance in mind, the application allows users to quickly access current weather conditions, temperature, humidity, wind speed, and other essential meteorological data.
+A lightweight, responsive weather application built with plain **HTML, CSS, and JavaScript**. Search for a city to view current weather conditions using the **OpenWeatherMap API**. No frontend frameworks or build tools are required.
 
-📌 Overview
+## Features
 
-The Weather App enables users to search for a city and instantly retrieve up-to-date weather information. By integrating with a weather API, the application fetches live data and presents it in an organized and visually appealing format. The project demonstrates the practical use of API integration, asynchronous JavaScript, responsive web design, and modern front-end development principles.
+- Search for current weather by city name
+- Display temperature in Celsius
+- Show humidity and wind speed
+- Display weather condition icons
+- Update results without reloading the page
+- Responsive layout for desktop and mobile screens
+- Handle invalid city names with user-friendly feedback
 
-Whether checking the weather before planning a trip, monitoring local conditions, or learning about API-based application development, this project serves as a useful and educational example.
+## Getting Started
 
-✨ Features
-Real-time weather data retrieval
-Search weather by city name
-Current temperature display in Celsius
-Humidity information
-Wind speed details
-Dynamic weather condition icons
-Clean and responsive user interface
-Mobile-friendly design
-Error handling for invalid city names
-Fast and lightweight performance
-🛠️ Technologies Used
-HTML5 – Structure and layout
-CSS3 – Styling and responsive design
-JavaScript (ES6+) – Logic and API integration
-OpenWeatherMap API – Live weather data source
-📂 Project Structure
+### Prerequisites
+
+- A modern web browser
+- An [OpenWeatherMap API key](https://home.openweathermap.org/api_keys)
+- A local development server, such as VS Code Live Server (recommended)
+
+### Run locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/weather-app.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd weather-app
+   ```
+
+3. Open `script.js` and configure your OpenWeatherMap API key where the project expects it.
+4. Start a local server and open `index.html` in your browser.
+5. Enter a city name and submit the search.
+
+> **Important:** Never commit a secret API key to GitHub. Client-side API keys can be viewed by visitors. For a public deployment, consider making weather requests through a serverless function or backend that holds the key securely.
+
+## How to Use
+
+| Step | Action |
+| --- | --- |
+| **1** | Type a city name in the search field |
+| **2** | Use the app's search button or submit the search form |
+| **3** | View the current temperature and weather conditions |
+| **4** | Check humidity, wind speed, and the weather icon |
+| **5** | Search another city to update the information |
+
+## Project Structure
+
+```text
 weather-app/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+├── index.html    # Structure and search interface
+├── style.css     # Layout, colors, and responsive styling
+├── script.js     # API requests and dynamic weather updates
+└── README.md     # Project documentation
+```
 
-🚀 How It Works
-The user enters a city name in the search field.
-JavaScript sends a request to the OpenWeatherMap API.
-The API returns real-time weather data for the specified location.
-The application processes the response and extracts relevant weather information.
-Weather details are displayed dynamically on the page without requiring a reload.
-🎯 Learning Outcomes
+## How It Works
 
-This project showcases several important web development concepts:
+1. The user enters a city name.
+2. JavaScript sends a request to OpenWeatherMap.
+3. The app reads the weather data returned by the API.
+4. The interface updates the temperature, humidity, wind, and conditions.
+5. If the search fails, the app displays an error message instead of weather data.
 
-Fetching data from external APIs
-Working with asynchronous JavaScript using async/await
-Parsing JSON responses
-DOM manipulation
-Event handling
-Responsive user interface design
-Error management and user feedback
+## Built With
 
-These concepts are fundamental for building modern web applications and serve as a strong foundation for more advanced projects.
+| Technology | Used For |
+| --- | --- |
+| **HTML5** | Semantic page structure |
+| **CSS3** | Styling and responsive layout |
+| **JavaScript (ES6+)** | User interactions, fetching weather data, and DOM updates |
+| **OpenWeatherMap API** | Current weather information |
 
-🔮 Future Enhancements
+## Publish with GitHub Pages
 
-Potential improvements for future versions include:
+You can publish the static frontend using GitHub Pages:
 
-5-day weather forecast
-Geolocation-based weather detection
-Dark and light theme toggle
-Weather maps integration
-Search history storage using Local Storage
-Air quality information
-Sunrise and sunset timings
-Multiple temperature units (°C/°F)
-👨‍💻 Author
+1. Open the repository on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select the `main` branch and the `/(root)` folder, then click **Save**.
+5. Find the published site link in the Pages settings.
 
-Developed by Rishav Raj as a front-end web development project to demonstrate API integration, responsive design, and modern JavaScript development practices.
+**Note:** GitHub Pages hosts static files. It does not keep API keys secret. Use a secure backend or serverless function if you need to protect a key.
 
-📄 License
+## What I Learned
 
-This project is open-source and available for educational and personal use. Feel free to modify, enhance, and build upon it for learning purposes.
+- Fetching data from external APIs using `async/await`
+- Working with JSON responses
+- Updating the page with DOM manipulation
+- Handling search events and failed API requests
+- Designing responsive pages with CSS
 
-If you found this project useful, consider giving it a ⭐ on GitHub and sharing it with others interested in web development.
+## Future Improvements
+
+- [ ] Five-day forecast
+- [ ] Weather based on device location
+- [ ] Dark and light theme
+- [ ] Recent city search history
+- [ ] Celsius and Fahrenheit toggle
+- [ ] Sunrise and sunset times
+- [ ] Air quality information
+- [ ] Weather maps
+
+## Author
+
+**Rishav Raj**
+
+Created as a frontend development project to practice JavaScript, API integration, and responsive web design.
+
+## License
+
+No license file is included in the supplied project structure. Add a `LICENSE` file to define reuse permissions before describing the repository as open-source.
 
